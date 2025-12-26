@@ -1,0 +1,121 @@
+
+
+
+.testmonial .slick-dots li button:before {
+
+color: #fc3c3c;
+    font-size: 65px;
+}
+
+.testmonial .slick-dots li.slick-active button:before {
+    opacity: 1;
+    color: #fc3c3c;
+}
+
+.testmonial .slick-dots{
+    bottom: -42px;
+}
+.testmonial .slick-track {
+    display: flex !important;
+    gap: 30px !important;
+}
+
+
+
+.style:after{
+
+animation-name: round1;
+animation-duration: 1.5s;
+animation-iteration-count: infinite;
+animation-timing-function: linear;
+
+
+}
+
+
+.style::before{
+
+animation-name: round2;
+animation-duration: 1s;
+animation-iteration-count: infinite;
+animation-timing-function: linear;
+
+
+}
+
+
+
+@keyframes round1 {
+
+    0%{scale: 1;
+        opacity: 1;
+
+    }
+     100%{scale: 1.8;
+        opacity: 0;
+
+    }
+    
+}
+
+
+@keyframes round2 {
+
+    0%{scale: 1;
+        opacity: 1;
+
+    }
+     100%{scale: 1.5;
+        opacity: 0;
+
+    }
+    
+}
+
+
+.zoom{
+
+    animation-name: round3;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+   
+}
+
+
+@keyframes round3 {
+
+    0%{scale: 1; }
+     50%{scale: 0.82; }
+      100%{scale: 1; }
+    
+}
+
+
+.logo-slider .slick-track {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.logo-slider .slick-track .images{
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+
+
+@keyframes up {
+
+    50%{scale: 0.8;}
+    100%{scale: 1;}
+    
+}
+
+.next:hover{
+    animation-name: up;
+    animation-timing-function: linear;
+    animation-duration:0.3s;
+    animation-iteration-count: 1;
+}
